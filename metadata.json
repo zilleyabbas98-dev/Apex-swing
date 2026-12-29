@@ -1,0 +1,6 @@
+{
+  "name": "Apex Swing",
+  "description": "A vertical 9:16 3D endless flight and tether runner with physically grounded aerodynamics, procedurally generated skyscrapers, dynamic weather cycles, customizable rigs, and boss fights every three minutes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
